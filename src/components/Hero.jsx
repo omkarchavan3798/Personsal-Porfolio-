@@ -41,7 +41,7 @@ export default function Hero({ isDarkMode }) {
 
           <div className="hero-image animate-slide-in-right">
             <img 
-              src="images\MyImage.jpeg" 
+              src="/images/profile.jpg" 
               alt="Omkar Chavan" 
               className="avatar-image animate-float"
               onError={(e) => {
