@@ -1,0 +1,50 @@
+.app {
+  min-height: 100vh;
+  background-color: var(--bg-light);
+  color: var(--text-color-light);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body.dark-mode .app {
+  background-color: var(--bg-dark);
+  color: var(--text-color-dark);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section Spacing */
+section {
+  padding: 80px 20px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 20px;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 40px 15px;
+  }
+
+  .container {
+    padding: 0 10px;
+  }
+}
